@@ -1,0 +1,62 @@
+#header {
+  width: 100vw;
+  height: 77.23px;
+  background-color: black;
+  border: solid black 2px;
+  position: relative;
+}
+#sun {
+  position: absolute;
+  top: 39%;
+  display: inline-block;
+}
+#logo {
+  top: 50%;
+  position: absolute;
+
+  left: 50%;
+  height: 77.23px;
+  transform: translate(-50%, -50%);
+}
+#contectUs {
+  text-align: center;
+  border-radius: 5px;
+
+  background-color: hsl(1.06deg 73.91% 45.1%);
+  padding: 8px 16px;
+  font-size: 1.2em;
+  color: white;
+  position: absolute;
+  top: 20%;
+  left: 2%;
+  display: inline-block;
+}
+#contectUs a {
+  color: white;
+  text-decoration: none;
+}
+#nav {
+    text-align: center;
+
+  top: 0;
+  background-color: white;
+  position: sticky;
+  border: solid 2px white;
+height: 50px;
+  width: 100vw;
+}
+
+nav a{
+    align-items: center;
+  text-align: center;
+  border-radius: 5px;
+  padding: 8px 16px;
+  font-size: 1.2em;
+  color: gray;
+  text-decoration: none;
+}
+
+nav a:hover {
+    color: brown;
+  background-color: rgb(252, 242, 242);
+}
