@@ -1,3 +1,7 @@
+a {
+  text-decoration: none;
+  color: wheat;
+}
 #header {
   width: 100vw;
   height: 77.23px;
@@ -36,27 +40,81 @@
   text-decoration: none;
 }
 #nav {
-    text-align: center;
+  text-align: center;
 
   top: 0;
   background-color: white;
   position: sticky;
   border: solid 2px white;
-height: 50px;
+  height: 50px;
   width: 100vw;
 }
 
-nav a{
-    align-items: center;
+nav a {
+  align-items: center;
   text-align: center;
   border-radius: 5px;
   padding: 8px 16px;
   font-size: 1.2em;
   color: gray;
-  text-decoration: none;
+  /* text-decoration: none; */
 }
 
 nav a:hover {
-    color: brown;
+  color: brown;
   background-color: rgb(252, 242, 242);
+}
+
+.newsbar {
+  margin: 0 25px;
+  width: calc(100vw -50px);
+  width: 100%;
+  border: 0.5px solid gray;
+  padding: 10px;
+  max-height: 100px;
+  min-width: calc(100vw -50px);
+  overflow-x: scroll;
+  overflow-y: hidden;
+  height: 350px;
+}
+
+.headline {
+  display: inline-block;
+  width: 150px;
+  border-left: 0.5px solid gray;
+}
+.headline a {
+  color: red;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.headline .date {
+  color: #595959;
+}
+
+.a {
+  font-size: 24px;
+}
+.b {
+  font-size: 20px;
+}
+.mainNews {
+  padding: 0 15px;
+  max-height: 100px;
+  display: inline-block;
+  width: 270px;
+  border-left: 0.5px solid gray;
+
+}
+.mainNews .time {
+    color: red;
+    font-weight: 500;
+}
+
+.mainNews p {
+    text-wrap: wrap;
+}
+.newsbar {
+      text-wrap: nowrap;
 }
